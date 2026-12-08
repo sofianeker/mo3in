@@ -20,7 +20,7 @@ jobs:
       - name: Install libraries
         run: |
           python -m pip install --upgrade pip
-          pip install pyinstaller openpyxl xlrd xlwt xlutils faster-whisper sounddevice
+          pip install pyinstaller openpyxl xlrd xlwt xlutils sounddevice "faster-whisper==1.1.0" "tokenizers==0.15.2" "ctranslate2==4.5.0" "av==12.3.0" "onnxruntime==1.19.2"
 
       - name: Download the voice model (Whisper base)
         shell: powershell
